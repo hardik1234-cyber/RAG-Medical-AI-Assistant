@@ -1,1 +1,0 @@
-# RAG-Medical-AI-Assistant
