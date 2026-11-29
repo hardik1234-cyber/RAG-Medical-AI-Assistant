@@ -2,8 +2,6 @@
 
 A secure, role-based access control (RBAC) chatbot designed for healthcare platforms, powered by Retrieval-Augmented Generation (RAG) with FastAPI, MongoDB, Pinecone, and LangChain.
 
-![Thumbnail](./assets/thumbnail.png)
-
 ## 🧠 Overview
 
 This project is a secure, role-sensitive chatbot that answers medical queries using LLMs and vector-based document retrieval. It supports role-based access for **Doctors**, **Nurses**, **Patients**, and **Admins**, ensuring that sensitive medical information is retrieved and displayed based on user privileges.
